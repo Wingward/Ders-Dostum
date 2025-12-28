@@ -22,7 +22,7 @@ export default function app() {
 */
 
   function handleFlip() {
-    setFlashCard(p => ({...p, isFlipped: !p.isFlipped}))
+    setFlashCard({...flashCard, isFlipped: !flashCard.isFlipped})
   }
 
   return (

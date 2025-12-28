@@ -21,8 +21,6 @@ export default function app() {
         3. Aynı kalıp sonraki tıklamalar için de tekrarlanmalıdır, böylece kullanıcı kartı istediği kadar ileri geri çevirmeye devam edebilir. 
 */
 
-  const [isFlipped, setIsFlipped] = useState(false)
-
   function handleFlip() {
     setIsFlipped(p => ({...p, isFlipped: !p.isFlipped}))
   }
@@ -37,7 +35,7 @@ export default function app() {
       {/*-------Aşağıdaki div'i düzenleyin------------*/}
 
       <div
-        className={`flash-card ${isFlipped ? "flipped" : ""}`}
+        className={`flash-card ${flashCard.isFlipped ? "flipped" : ""}`}
         onClick={handleFlip}
       >
         {/*-------Yukarıdaki div'i düzenleyin------------*/}

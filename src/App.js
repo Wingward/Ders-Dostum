@@ -7,6 +7,7 @@ export default function app() {
     choices: ["JavaScript framework'ü", "JavaScript kütüphanesi"],
     answer: "JavaScript kütüphanesi.",
     explanation: `Birinin framework diyebilme cüretini gösterdiğini duyarsanız, onu mümkün olduğunca bilgili bir şekilde düzeltmeniz, tercihen yanıtınıza " aslında..." diye başlamanız önemlidir.`,
+    isFlipped: false
   });
 
   /* Challenge: 
@@ -23,7 +24,7 @@ export default function app() {
   const [isFlipped, setIsFlipped] = useState(false)
 
   function handleFlip() {
-    setIsFlipped(p => !p)
+    setIsFlipped(p => ({...p, isFlipped: !p.isFlipped}))
   }
 
   return (

@@ -23,7 +23,7 @@ export default function app() {
   const [isFlipped, setIsFlipped] = useState(false)
 
   function handleFlip() {
-    setIsFlipped(prevIsFlipped => !prevIsFlipped)
+    setIsFlipped(p => !p)
   }
 
   return (
